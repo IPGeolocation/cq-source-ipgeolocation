@@ -14,14 +14,14 @@ Every table also carries the CloudQuery system columns `_cq_id` and `_cq_parent_
 
 ## ipgeolocation_ip_geolocation
 
-One row per entry in `ips`, or a single row for the caller's public IP when `ips` is empty. Works on the free plan; columns marked Paid below need a paid plan. Source: [IP Geolocation API](https://ipgeolocation.io/documentation/ip-location-api.html).
+One row per looked-up address: each entry in `ips`, or the caller's public IP when `ips` is empty. With the default write mode, entries that resolve to the same address share one row. Works on the free plan; columns marked Paid below need a paid plan. Source: [IP Geolocation API](https://ipgeolocation.io/documentation/ip-location-api.html).
 
 ### Identity
 
 | Column | Type | Description |
 |---|---|---|
 | `ip` | text | The IP that was looked up. Primary key |
-| `domain` | text | Domain associated with the IP, when the API has one |
+| `domain` | text | The domain name you sent in `ips`, for a domain lookup. Empty for an IP lookup |
 | `hostname` | text | Reverse DNS hostname. NULL unless `include_hostname` is true |
 
 ### Location
