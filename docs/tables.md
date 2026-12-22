@@ -44,8 +44,8 @@ One row per looked-up address: each entry in `ips`, or the caller's public IP wh
 | `longitude` | text | Longitude, stored as text |
 | `is_eu` | boolean | True when the country is an EU member state |
 | `geoname_id` | text | GeoNames identifier |
-| `locality` | text | Locality or neighbourhood. NULL unless `include_geo_accuracy` is true |
-| `accuracy_radius` | text | Accuracy radius in kilometres. NULL unless `include_geo_accuracy` is true |
+| `locality` | text | Locality or neighborhood. NULL unless `include_geo_accuracy` is true |
+| `accuracy_radius` | text | Accuracy radius in kilometers. NULL unless `include_geo_accuracy` is true |
 | `confidence` | text | `low`, `medium` or `high`. NULL unless `include_geo_accuracy` is true |
 | `dma_code` | text | Designated Market Area code, US only. NULL unless `include_dma_code` is true |
 
@@ -55,7 +55,7 @@ Latitude, longitude and accuracy radius come back from the API as strings and ar
 
 | Column | Type | Description |
 |---|---|---|
-| `calling_code` | text | International dialling prefix |
+| `calling_code` | text | International dialing prefix |
 | `tld` | text | Country code top level domain |
 | `languages` | text | Official languages, comma separated |
 | `currency_code` | text | ISO 4217 currency code |
@@ -131,7 +131,7 @@ One row per entry in `ips`. Requires a paid plan and costs 2 credits per lookup.
 | `vpn_last_seen` | text | Date the IP was last seen as a VPN exit |
 | `is_relay` | boolean | Relay network such as iCloud Private Relay |
 | `relay_provider_name` | text | Relay operator |
-| `is_anonymous` | boolean | Any form of anonymisation detected |
+| `is_anonymous` | boolean | Any form of anonymization detected |
 | `is_known_attacker` | boolean | Flagged for attack activity |
 | `is_bot` | boolean | Automated traffic detected |
 | `bot_confidence_score` | integer | Bot detection confidence from 0 to 100 |

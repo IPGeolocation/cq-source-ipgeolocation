@@ -2,7 +2,7 @@
 
 ## Do I need a paid IPGeolocation.io plan?
 
-Not for the geolocation table. The free Developer plan allows 1,000 requests a day and covers `ipgeolocation_ip_geolocation` with its base fields. The security, abuse, ASN and user agent endpoints need a paid plan, as do the optional modules `include_security`, `include_abuse`, `include_geo_accuracy`, `include_dma_code` and `include_hostname`.
+Not for the geolocation table. The free Developer plan allows 1,000 credits a day and covers `ipgeolocation_ip_geolocation` with its base fields. The security, abuse, ASN and user agent endpoints need a paid plan, as do the optional modules `include_security`, `include_abuse`, `include_geo_accuracy`, `include_dma_code` and `include_hostname`.
 
 ## Which CloudQuery destinations work with this plugin?
 

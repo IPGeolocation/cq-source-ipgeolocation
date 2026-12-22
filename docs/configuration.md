@@ -99,13 +99,13 @@ spec:
 
 | Option | Columns added | Notes |
 |---|---|---|
-| `include_geo_accuracy` | `locality`, `accuracy_radius`, `confidence` | `accuracy_radius` is a radius in kilometres stored as text. `confidence` is `low`, `medium` or `high`. `locality` is empty for some IPs |
+| `include_geo_accuracy` | `locality`, `accuracy_radius`, `confidence` | `accuracy_radius` is a radius in kilometers stored as text. `confidence` is `low`, `medium` or `high`. `locality` is empty for some IPs |
 | `include_dma_code` | `dma_code` | Designated Market Area code. The API fills it for US locations and returns an empty string elsewhere |
 | `include_hostname` | `hostname` | When the hostname cannot be resolved, the API returns the queried IP itself |
 
 `hostname_lookup` picks the resolution strategy:
 
-| Value | Behaviour |
+| Value | Behavior |
 |---|---|
 | `database` | Looks the name up in the IPGeolocation.io hostname database. Fast, but the API documents it as experimental and it can return unexpected values |
 | `live` | Performs a live reverse DNS lookup. More accurate, adds latency to every request |
@@ -140,7 +140,7 @@ spec:
 
 Worth knowing:
 
-- Values are case insensitive and duplicates are collapsed. An unrecognised value fails validation before any request goes out.
+- Values are case insensitive and duplicates are collapsed. An unrecognized value fails validation before any request goes out.
 - Columns you did not select are NULL. A selected column holds an empty string when the ASN genuinely has none, so "none exist" stays distinguishable from "not fetched".
 - The setting applies to lookups by IP and by AS number alike, and does not change the credit cost, which stays at 1 per lookup.
 
