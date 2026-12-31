@@ -37,7 +37,7 @@ See [Tables](tables.md) for every column and its type.
 
 ## Getting an API Key
 
-Create an account at [app.ipgeolocation.io/signup](https://app.ipgeolocation.io/signup) and copy the key from your dashboard. No card is needed for the free Developer plan, which allows 1,000 requests per day and covers `ipgeolocation_ip_geolocation`. The security, abuse, ASN and user agent endpoints need a paid plan. Current limits are on the [pricing page](https://ipgeolocation.io/pricing.html).
+Create an account at [app.ipgeolocation.io/signup](https://app.ipgeolocation.io/signup) and copy the key from your dashboard. No card is needed for the free Developer plan, which allows 1,000 credits per day and covers `ipgeolocation_ip_geolocation`. The security, abuse, ASN and user agent endpoints need a paid plan. Current limits are on the [pricing page](https://ipgeolocation.io/pricing.html).
 
 ## Quick Start
 
