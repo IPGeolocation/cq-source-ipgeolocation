@@ -115,4 +115,4 @@ A row naming the United States and Google confirms the key, the plugin and the d
 
 - Plugin bugs and feature requests: [github.com/IPGeolocation/cq-source-ipgeolocation/issues](https://github.com/IPGeolocation/cq-source-ipgeolocation/issues)
 - API questions, credits and plan limits: [IPGeolocation.io support](https://ipgeolocation.io/contact.html)
-- CloudQuery CLI behaviour: [CloudQuery documentation](https://docs.cloudquery.io)
+- CloudQuery CLI behavior: [CloudQuery documentation](https://docs.cloudquery.io)
